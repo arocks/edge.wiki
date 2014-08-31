@@ -1,0 +1,32 @@
+# Welcome to the edge!
+
+__edge__ - a lighter, cutting-edge Django project skeleton.
+
+## Features
+
+* Python 3 support - e.g. excludes pycache files from gitignore
+* Django 1.7 support - e.g. south dependency removed
+* Bootstrap bundled - Out of the box functional home page, all bootstrap assets included
+* Clean start - Based on Django 1.7 project structure
+* Minimal dependencies - Only essential packages listed in requirements.txt not all recommended ones
+
+## Which packages were included and why?
+
+* django-braces - Essential set of mixins
+
+## Quick start:
+
+Use the following one-liner but change `myproj` at end to the name of your project:
+
+    $ django-admin.py startproject --template=https://github.com/arocks/edge/archive/master.zip --extension=py,md,html myproj
+
+## Proposed Features
+
+- Admin themed with bootstrap. Try to have foreign key drop down.
+  - Django suit is not fully free. See Pricing.
+  - [Grappelli](http://grappelliproject.com/) (not bootstrap :( but so many good features)
+  - [django-admin-bootstrapped](https://github.com/django-admin-bootstrapped/django-admin-bootstrapped) (light but no foreign key part) [Intro post](https://riccardo.forina.me/bootstrap-your-django-admin-in-3-minutes/)
+- Include `django compressor`. Full [python sass pipeline](https://github.com/twbs/bootstrap-sass) might be ambitious.
+- Add messages (See [simple example](http://stackoverflow.com/a/16711962/3107299) )
+- Add 404.html and 500.html
+- Add py.test in the dev env. Change app template to include it.
