@@ -2,6 +2,8 @@
 
 __edge__ - a lighter, cutting-edge Django project skeleton.
 
+![screenshot](http://i.imgur.com/EAfa0s9.jpg)
+
 ## Features
 
 * Python 3 support - e.g. excludes pycache files from gitignore
