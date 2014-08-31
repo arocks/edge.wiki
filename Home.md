@@ -28,7 +28,11 @@ Use the following one-liner but change `myproj` at end to the name of your proje
   - [django-admin-bootstrapped](https://github.com/django-admin-bootstrapped/django-admin-bootstrapped) (light but no foreign key part) [Intro post](https://riccardo.forina.me/bootstrap-your-django-admin-in-3-minutes/)
   - [django-admin-bootstrap Responsive](https://github.com/douglasmiranda/django-admin-bootstrap/)
   - Or simply override the templates in admin folder
-- Include `django compressor`. Full [python sass pipeline](https://github.com/twbs/bootstrap-sass) might be ambitious.
+- Include `django compressor`. Full python sass pipeline might be ambitious.
+  - Short [tip](http://jamie.curle.io/blog/using-pyscss-django_compressor/) on django compressor and pyscss
+  - Twitter [scss port](https://github.com/twbs/bootstrap-sass). Adding as a [sub-module](http://stackoverflow.com/questions/5252450/using-someone-elses-repo-as-a-git-submodule-on-github) in github.
+  - See also [django-pyscss](https://github.com/fusionbox/django-pyscss)
+  - Bootstrap setup in Django tutorial [part 2](http://www.lasolution.be/blog/using-your-own-flavor-bootstrap-django-project-part-2.html)
 - Add messages (See [simple example](http://stackoverflow.com/a/16711962/3107299) )
 - Add 404.html and 500.html
 - Add py.test in the dev env. Change app template to include it.
