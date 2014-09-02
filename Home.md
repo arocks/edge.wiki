@@ -49,3 +49,4 @@ Use the following one-liner but change `myproj` at end to the name of your proje
 - Add py.test in the dev env. Change app template to include it.
 - Add crispy forms for bootstrapped forms
 - Sign in, sign out and sign up forms using crispy
+- Extract navbar into a `_navbar.html` with a navigation pattern
