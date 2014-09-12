@@ -57,6 +57,14 @@ Project is on Github: [https://github.com/arocks/edge](https://github.com/arocks
 
   * initial release
 
+## Screens
+
+### After Log-in
+![After Log-in](http://i.imgur.com/aCYser3l.jpg)
+
+### Anonymous Visitor
+![Anonymous Visitor](http://i.imgur.com/PEyLbLWl.jpg)
+
 ## Credits
 
 - Background photo courtesy: [Death to the Stock Photo](http://deathtothestockphoto.com/)
