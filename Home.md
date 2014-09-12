@@ -8,7 +8,8 @@ __edge__ - a lighter, cutting-edge Django project skeleton.
 
 * Python 3 support - e.g. Uses pathlib for paths in settings
 * Django 1.7 support - e.g. south dependency removed
-* Bootstrap bundled - Snazzy home page out of the box, all bootstrap assets included
+* Sign-in, Sign-up and Logouts - Basic user registration and sign-ins using crispy forms
+* Bootstrap bundled - Snazzy Bootstrap 3 based home page and admin out of the box
 * Clean start - Based on Django 1.7 project structure
 * Secrets Secure - Picks SECRET_KEY from environment as a best practise
 * Minimal dependencies - Only essential packages listed in requirements.txt not all recommended ones
@@ -30,7 +31,7 @@ __Warning__: Software is currently beta and bleeding edge.
 
 Use the following one-liner but change `myproj` at end to the name of your project:
 
-    $ django-admin.py startproject --template=https://github.com/arocks/edge/archive/master.zip --extension=py,md,html myproj
+    $ django-admin.py startproject --template=https://github.com/arocks/edge/archive/master.zip --extension=py,md,html,env myproj
 
 ## Changelog
 
