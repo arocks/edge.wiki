@@ -2,7 +2,7 @@
 
 __edge__ - a lighter, cutting-edge Django project skeleton.
 
-![screenshot](http://i.imgur.com/EAfa0s9.jpg)
+![screenshot](http://i.imgur.com/PEyLbLWl.jpg)
 
 ## Features
 
