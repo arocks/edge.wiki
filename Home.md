@@ -33,15 +33,30 @@ Use the following one-liner but change `myproj` at end to the name of your proje
 
     $ django-admin.py startproject --template=https://github.com/arocks/edge/archive/master.zip --extension=py,md,html,env myproj
 
+
+## Customisation Tips:
+
+1. Brand Name: Edit `src/templates/_brandname.html` 
+2. Logo: Change `src/static/site/img/logo.png`
+3. Settings: Set environment vars. Move `local.env` out of git.
+4. CSS: Change `src/static/site/css/main.css`
+
 ## Changelog
 
 === (2014-09-12) ===
 
   * Added django-environ and pathlib
+  * Added Sign-in, Sign-up, logout functionality. 
+  * Admin now has bootstrap theme.
 
 === (2014-09-01) ===
 
   * initial release
+
+## Credits
+
+- Background photo courtesy: [Death to the Stock Photo](http://deathtothestockphoto.com/)
+- Social icons: [Font Awesome icons](http://fontawesome.io/)
 
 ## Proposed Features
 
