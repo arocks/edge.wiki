@@ -6,10 +6,11 @@ __edge__ - a lighter, cutting-edge Django project skeleton.
 
 ## Features
 
-* Python 3 support - e.g. excludes pycache files from gitignore
+* Python 3 support - e.g. Uses pathlib for paths in settings
 * Django 1.7 support - e.g. south dependency removed
 * Bootstrap bundled - Snazzy home page out of the box, all bootstrap assets included
 * Clean start - Based on Django 1.7 project structure
+* Secrets Secure - Picks SECRET_KEY from environment as a best practise
 * Minimal dependencies - Only essential packages listed in requirements.txt not all recommended ones
 
 __Warning__: Software is currently beta and bleeding edge.
