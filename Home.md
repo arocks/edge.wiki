@@ -2,8 +2,6 @@
 
 __edge__ - a rapid, cutting-edge Django project skeleton. 
 
-Github: [https://github.com/arocks/edge](https://github.com/arocks/edge)
-
 ![screenshot](http://i.imgur.com/PEyLbLWl.jpg)
 
 ## Features
@@ -27,14 +25,18 @@ __Warning__: Software is currently beta and bleeding edge.
 
 ## Which packages were included and why?
 
-* django-braces - Essential set of mixins
+* django-environ - By default, settings has environment specific information. This package helps you define such variables in the environment which is more secure.
+* django-crispy-forms - Provides the Sign-in and Sign-up forms.
+* django-braces - Essential set of mixins used for the included views
+* django-admin-bootstrapped - Added Bootstrap 3 theme to the admin
 
 ## Quick start:
 
-Use the following one-liner but change `myproj` at end to the name of your project:
+Use the following one-liner but change `my_proj` at end to the name of your project:
 
-    $ django-admin.py startproject --template=https://github.com/arocks/edge/archive/master.zip --extension=py,md,html,env myproj
+    $ django-admin.py startproject --template=https://github.com/arocks/edge/archive/master.zip --extension=py,md,html,env my_proj
 
+Project is on Github: [https://github.com/arocks/edge](https://github.com/arocks/edge)
 
 ## Customisation Tips:
 
