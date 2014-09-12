@@ -1,6 +1,8 @@
 # Welcome to the edge!
 
-__edge__ - a lighter, cutting-edge Django project skeleton.
+__edge__ - a rapid, cutting-edge Django project skeleton. 
+
+Github: [https://github.com/arocks/edge](https://github.com/arocks/edge)
 
 ![screenshot](http://i.imgur.com/PEyLbLWl.jpg)
 
