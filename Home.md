@@ -31,6 +31,16 @@ Use the following one-liner but change `myproj` at end to the name of your proje
 
     $ django-admin.py startproject --template=https://github.com/arocks/edge/archive/master.zip --extension=py,md,html myproj
 
+## Changelog
+
+=== (2014-09-12) ===
+
+  * Added django-environ and pathlib
+
+=== (2014-09-01) ===
+
+  * initial release
+
 ## Proposed Features
 
 - Admin themed with bootstrap. Try to have foreign key drop down.
