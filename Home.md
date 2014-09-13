@@ -35,6 +35,9 @@ __Warning__: Software is currently beta and bleeding edge.
 Use the following one-liner but change `my_proj` at end to the name of your project:
 
     $ django-admin.py startproject --template=https://github.com/arocks/edge/archive/master.zip --extension=py,md,html,env my_proj
+    $ pip install -r requirements.txt 
+    $ cd src
+    $ python manage.py migrate
 
 Project is on Github: [https://github.com/arocks/edge](https://github.com/arocks/edge)
 
