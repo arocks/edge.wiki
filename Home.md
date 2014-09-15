@@ -94,3 +94,4 @@ Project is on Github: [https://github.com/arocks/edge](https://github.com/arocks
 - Add crispy forms for bootstrapped forms
 - Sign in, sign out and sign up forms using crispy
 - Extract navbar into a `_navbar.html` with a navigation pattern
+- Include Django Debug toolbar
