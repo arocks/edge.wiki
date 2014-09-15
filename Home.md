@@ -21,6 +21,7 @@ __Warning__: Software is currently beta and bleeding edge.
 * Django programmers are not designers. They need a better starting point say, with Bootstrap.
 * Many project skeletons contain recommended packages making them bloated.
 * None of the project skeletons were Python 3 and Django 1.7 compatible at the time of creating the project.
+* Simple user authentication for rapid prototyping
 * Better layout (a subjective preference) that is intuitive to use.
 
 ## Which packages were included and why?
@@ -47,6 +48,7 @@ Project is on Github: [https://github.com/arocks/edge](https://github.com/arocks
 2. Logo: Change `src/static/site/img/logo.png`
 3. Settings: Set environment vars. Move `local.env` out of git.
 4. CSS: Change `src/static/site/css/main.css`
+5. Authentication: Use a more complete authentication solution like django-allauth that handle password resets, email ids etc.
 
 ## Changelog
 
