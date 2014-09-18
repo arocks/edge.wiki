@@ -33,7 +33,7 @@ __Warning__: Software is currently beta and bleeding edge.
 
 ## Quick start:
 
-Use the following one-liner but change `my_proj` at end to the name of your project:
+Use the following commands but change `my_proj` at end of first command to the name of your project:
 
     $ django-admin.py startproject --template=https://github.com/arocks/edge/archive/master.zip --extension=py,md,html,env my_proj
     $ pip install -r requirements.txt 
