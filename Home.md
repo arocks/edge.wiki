@@ -11,7 +11,7 @@ __edge__ - a rapid, cutting-edge Django project skeleton.
 * Sign-in, Sign-up and Logouts - Basic user registration and sign-ins using crispy forms
 * Bootstrap bundled - Snazzy Bootstrap 3 based home page and admin out of the box
 * Clean start - Based on Django 1.7 project structure
-* Secrets Secure - Picks SECRET_KEY from environment as a best practise
+* Secrets Secure - Picks SECRET_KEY from environment as a best practice
 * Minimal dependencies - Only essential packages listed in requirements.txt not all recommended ones
 
 __Warning__: Software is currently beta and bleeding edge.
@@ -36,6 +36,7 @@ __Warning__: Software is currently beta and bleeding edge.
 Use the following commands but change `my_proj` at end of first command to the name of your project:
 
     $ django-admin.py startproject --template=https://github.com/arocks/edge/archive/master.zip --extension=py,md,html,env my_proj
+    $ cd my_proj
     $ pip install -r requirements.txt 
     $ cd src
     $ python manage.py migrate
