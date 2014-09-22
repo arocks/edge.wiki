@@ -33,6 +33,11 @@ __Warning__: Software is currently beta and bleeding edge.
 
 ## Quick start:
 
+Skip the next set of commands if you know how to create a virtual environment in Python 3:
+
+    $ python3.4 -m venv py34env
+    $ . py34env/bin/activate
+
 Use the following commands but change `my_proj` at end of first command to the name of your project:
 
     $ django-admin.py startproject --template=https://github.com/arocks/edge/archive/master.zip --extension=py,md,html,env my_proj
@@ -78,21 +83,24 @@ Project is on Github: [https://github.com/arocks/edge](https://github.com/arocks
 
 ## Proposed Features
 
+- Add py.test in the dev env. Change app template to include it.
+- Include `django compressor`. Full python sass pipeline might be ambitious.
+  - Short [tip](http://jamie.curle.io/blog/using-pyscss-django_compressor/) on django compressor and pyscss
+  - Twitter [scss port](https://github.com/twbs/bootstrap-sass). Adding as a [sub-module](http://stackoverflow.com/questions/5252450/using-someone-elses-repo-as-a-git-submodule-on-github) in github.
+  - See also [django-pyscss](https://github.com/fusionbox/django-pyscss)
+  - Bootstrap setup in Django tutorial [part 2](http://www.lasolution.be/blog/using-your-own-flavor-bootstrap-django-project-part-2.html)
+- Extract navbar into a `_navbar.html` with a navigation pattern
+- Add 404.html and 500.html
+
+Completed or partially done:
+
 - Admin themed with bootstrap. Try to have foreign key drop down.
   - Django suit is not fully free. See Pricing.
   - [Grappelli](http://grappelliproject.com/) (not bootstrap :( but so many good features)
   - [django-admin-bootstrapped](https://github.com/django-admin-bootstrapped/django-admin-bootstrapped) (light but no foreign key part) [Intro post](https://riccardo.forina.me/bootstrap-your-django-admin-in-3-minutes/)
   - [django-admin-bootstrap Responsive](https://github.com/douglasmiranda/django-admin-bootstrap/)
   - Or simply override the templates in admin folder
-- Include `django compressor`. Full python sass pipeline might be ambitious.
-  - Short [tip](http://jamie.curle.io/blog/using-pyscss-django_compressor/) on django compressor and pyscss
-  - Twitter [scss port](https://github.com/twbs/bootstrap-sass). Adding as a [sub-module](http://stackoverflow.com/questions/5252450/using-someone-elses-repo-as-a-git-submodule-on-github) in github.
-  - See also [django-pyscss](https://github.com/fusionbox/django-pyscss)
-  - Bootstrap setup in Django tutorial [part 2](http://www.lasolution.be/blog/using-your-own-flavor-bootstrap-django-project-part-2.html)
 - Add messages (See [simple example](http://stackoverflow.com/a/16711962/3107299) )
-- Add 404.html and 500.html
-- Add py.test in the dev env. Change app template to include it.
 - Add crispy forms for bootstrapped forms
 - Sign in, sign out and sign up forms using crispy
-- Extract navbar into a `_navbar.html` with a navigation pattern
 - Include Django Debug toolbar
