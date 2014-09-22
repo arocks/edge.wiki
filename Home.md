@@ -24,6 +24,8 @@ __Warning__: Software is currently beta and bleeding edge.
 * Simple user authentication for rapid prototyping
 * Better layout (a subjective preference) that is intuitive to use.
 
+More details in this [blog post](http://arunrocks.com/introducing-edge-a-modern-django-project-template/)
+
 ## Which packages were included and why?
 
 * django-environ - By default, settings has environment specific information. This package helps you define such variables in the environment which is more secure.
