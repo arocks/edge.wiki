@@ -102,6 +102,7 @@ Completed or partially done:
   - [django-admin-bootstrapped](https://github.com/django-admin-bootstrapped/django-admin-bootstrapped) (light but no foreign key part) [Intro post](https://riccardo.forina.me/bootstrap-your-django-admin-in-3-minutes/)
   - [django-admin-bootstrap Responsive](https://github.com/douglasmiranda/django-admin-bootstrap/)
   - Or simply override the templates in admin folder
+- Add password reset and change [forms](http://www.reddit.com/r/django/comments/2hp91t/barebones_django_authentication_for_the/)
 - Add messages (See [simple example](http://stackoverflow.com/a/16711962/3107299) )
 - Add crispy forms for bootstrapped forms
 - Sign in, sign out and sign up forms using crispy
