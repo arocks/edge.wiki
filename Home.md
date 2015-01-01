@@ -85,6 +85,7 @@ Project is on Github: [https://github.com/arocks/edge](https://github.com/arocks
 
 ## Proposed Features
 
+- Add a simple user profile model <https://github.com/arocks/edge/issues/2>
 - Add py.test in the dev env. Change app template to include it.
 - Include `django compressor`. Full python sass pipeline might be ambitious.
   - Short [tip](http://jamie.curle.io/blog/using-pyscss-django_compressor/) on django compressor and pyscss
