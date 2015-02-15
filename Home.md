@@ -42,6 +42,7 @@ Skip the next set of commands if you know how to create a virtual environment in
 
 Use the following commands but change `my_proj` at end of first command to the name of your project:
 
+    $ pip install django
     $ django-admin.py startproject --template=https://github.com/arocks/edge/archive/master.zip --extension=py,md,html,env my_proj
     $ cd my_proj
     $ pip install -r requirements.txt 
