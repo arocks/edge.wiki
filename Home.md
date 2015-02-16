@@ -95,6 +95,7 @@ Project is on Github: [https://github.com/arocks/edge](https://github.com/arocks
   - Bootstrap setup in Django tutorial [part 2](http://www.lasolution.be/blog/using-your-own-flavor-bootstrap-django-project-part-2.html)
 - Extract navbar into a `_navbar.html` with a navigation pattern
 - Add 404.html and 500.html
+- Logging into files for debugging: http://www.caktusgroup.com/blog/2015/01/27/Django-Logging-Configuration-logging_config-default-settings-logger/
 - Include a fabfile (or some other Py 3 compatible deployer like Paver) to push to a Cloud host 
 
 Completed or partially done:
