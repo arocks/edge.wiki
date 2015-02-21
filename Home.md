@@ -56,7 +56,11 @@ Use the following commands but change `my_proj` (at end of first command and oth
     $ cd src
     $ python manage.py migrate
 
-Project is on Github: [https://github.com/arocks/edge](https://github.com/arocks/edge). Please raise an issue there if you notice any bugs and would like to request features.
+On Windows, you might want to install the requirements file using wheels (especially if you don't have a C compiler) using the following command instead:
+
+    $ pip install --use-wheel -r requirements.txt 
+
+Please raise an issue on the [Github project page](https://github.com/arocks/edge) if you notice any bugs and would like to request features.
 
 ## Customisation Tips:
 
