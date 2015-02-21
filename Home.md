@@ -1,4 +1,4 @@
-# Welcome to the edge!
+# Welcome to the edge v2.0!
 
 __edge__ - a rapid, cutting-edge Django project skeleton. More screenshots below:
 
