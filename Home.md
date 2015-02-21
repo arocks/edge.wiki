@@ -2,7 +2,7 @@
 
 __edge__ - a rapid, cutting-edge Django project skeleton. More screenshots below:
 
-![screenshot](http://i.imgur.com/PEyLbLWl.jpg)
+![screenshot](http://i.imgur.com/hvmrudL.jpg)
 
 ## Features
 
@@ -104,11 +104,17 @@ Please raise an issue on the [Github project page](https://github.com/arocks/edg
 
 ## Screens
 
-### After Log-in
-![After Log-in](http://i.imgur.com/aCYser3l.jpg)
-
 ### Anonymous Visitor
-![Anonymous Visitor](http://i.imgur.com/PEyLbLWl.jpg)
+![Anonymous Visitor](http://i.imgur.com/fSyrWq2.jpg)
+
+### Login Page
+![login page](http://i.imgur.com/qdBIn94.jpg)
+
+### After Log-in
+![After Log-in](http://i.imgur.com/hvmrudL.jpg)
+
+### User's Profile page
+![Profile page](http://i.imgur.com/etvmQG4.jpg)
 
 ## Credits
 
