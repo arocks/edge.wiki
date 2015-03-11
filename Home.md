@@ -133,6 +133,7 @@ Please raise an issue on the [Github project page](https://github.com/arocks/edg
 - Add 404.html and 500.html
 - Logging into files for debugging: http://www.caktusgroup.com/blog/2015/01/27/Django-Logging-Configuration-logging_config-default-settings-logger/
 - Include a fabfile (or some other Py 3 compatible deployer like Paver) to push to a Cloud host 
+- Add a better debugger like werkzeug by [adding a few lines to wsgi.py](http://stackoverflow.com/questions/17689797/how-to-use-werkzeug-debugger-in-dotcloud?noredirect=1#comment26054122_17689797)
 
 Completed or partially done:
 
