@@ -80,6 +80,7 @@ Please raise an issue on the [Github project page](https://github.com/arocks/edg
 # More information
 
 * [[FAQ|FAQ (Frequently Asked Questions)]]
-* [[Changelog|Changelog]]
+* [[Tutorials|Tutorials]]
 * [[Credits|Credits]]
 * [[Proposed Features|Proposed Features]]
+* [[Changelog|Changelog]]
