@@ -1,0 +1,1 @@
+[[Edge Django Project Template Wiki|Home]] &copy; 2015 [Arun Ravindran](http://arunrocks.com)
