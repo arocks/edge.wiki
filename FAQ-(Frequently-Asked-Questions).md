@@ -32,3 +32,16 @@ The accounts app contains most of the sign up and sign in functionality. The vie
 You can reduce the height of the jumbotron, say add this to the end of in `main.css` to make the cover image half the height of the browser window:
 
     .corporate-jumbo { height: 50%; }
+
+## Deployment
+
+### How to run this with gunicorn?
+
+In production you will want to use the production `settings.py`. Make sure that your `wsgi.py` picks up the right settings. You can do this in two ways:
+
+1. Set the environment variable `DJANGO_SETTINGS_MODULE` to point to `my_proj.settings.production`
+2. Edit or copy the `wsgi.py` with the following line:
+
+        os.environ.setdefault("DJANGO_SETTINGS_MODULE", "my_proj.settings.production")
+
+_[Thanks to abadger1406 for this question]_
