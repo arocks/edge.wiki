@@ -77,7 +77,7 @@ Please raise an issue on the [Github project page](https://github.com/arocks/edg
 ![Profile page](http://i.imgur.com/etvmQG4.jpg)
 
 
-## More information
+# More information
 
 * [[FAQ|FAQ (Frequently Asked Questions)]]
 * [[Changelog|Changelog]]
