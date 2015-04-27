@@ -60,6 +60,10 @@ On Windows, you might want to install the requirements file using wheels (especi
 
     $ pip install --use-wheel -r requirements.txt 
 
+Adding a new app say `polls` would be like:
+
+    $ python manage.py startapp polls
+
 Please raise an issue on the [Github project page](https://github.com/arocks/edge) if you notice any bugs and would like to request features.
 
 ## Screens
