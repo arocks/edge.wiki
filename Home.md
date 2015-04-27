@@ -78,9 +78,8 @@ Please raise an issue on the [Github project page](https://github.com/arocks/edg
 
 ### Video Demo
 
-[![Demo](http://img.youtube.com/vi/ff_xRmG27mg/0.jpg)](http://youtu.be/ff_xRmG27mg)
+[![Demo](http://share.gifyoutube.com/y4V1bw.gif)](http://youtu.be/ff_xRmG27mg)
 
-<iframe width="560" height="315" src="https://www.youtube.com/embed/ff_xRmG27mg" frameborder="0" allowfullscreen></iframe>
 
 # More information
 
