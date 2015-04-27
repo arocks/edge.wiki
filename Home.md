@@ -76,11 +76,17 @@ Please raise an issue on the [Github project page](https://github.com/arocks/edg
 ### User's Profile page
 ![Profile page](http://i.imgur.com/etvmQG4.jpg)
 
+### Video Demo
+
+[![Demo](http://img.youtube.com/vi/ff_xRmG27mg/0.jpg)](http://youtu.be/ff_xRmG27mg)
+
+<iframe width="560" height="315" src="https://www.youtube.com/embed/ff_xRmG27mg" frameborder="0" allowfullscreen></iframe>
 
 # More information
 
 * [[FAQ|FAQ (Frequently Asked Questions)]]
 * [[Tutorials|Tutorials]]
+* [[Architecture|Architecture]]
 * [[Credits|Credits]]
 * [[Proposed Features|Proposed Features]]
 * [[Changelog|Changelog]]
