@@ -55,12 +55,17 @@ Use the following commands but change `my_proj` (at end of first command and oth
     $ pip install -r requirements.txt 
     $ cd src
     $ python manage.py migrate
+    $ python manage.py createsuperuser
 
 On Windows, you might want to install the requirements file using wheels (especially if you don't have a C compiler) using the following command instead:
 
     $ pip install --use-wheel -r requirements.txt 
 
-Adding a new app say `polls` would be like:
+On some Linux systems, Pillow will not install unless you install a C compiler:
+
+    $ sudo apt-get install python3-dev python3-setuptools
+
+Now, you are all set. Adding a new app say `polls` would be like:
 
     $ python manage.py startapp polls
 
